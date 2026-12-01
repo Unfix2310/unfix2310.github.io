@@ -6,7 +6,7 @@ Independent product website: https://lunakeep.github.io/
 - Privacy policy: `/privacy/`
 - Support: `/support/`
 
-All three pages include English and Traditional Chinese content (`#zh`). Styles, icons, and images are stored in this repository; no assets are loaded from the studio website.
+English pages are at `/`, `/privacy/`, and `/support/`; Traditional Chinese pages are at `/zh/`, `/zh/privacy/`, and `/zh/support/`. Each page contains one language. Browser language detection runs on English entry routes; manual language selection is remembered locally. Direct `/zh/` links stay Chinese. Legacy `#zh` links redirect to the equivalent Chinese page. Styles, icons, and images are stored in this repository; no assets are loaded from the studio website.
 
 ## Local development
 
@@ -16,7 +16,13 @@ This is a plain HTML/CSS site with no package dependencies or build step. From t
 python3 -m http.server 3001 --bind 0.0.0.0
 ```
 
-Check `/`, `/privacy/`, and `/support/`, including the Chinese links, stylesheet, and icons.
+Check both language versions, language switching, legacy `#zh` links, stylesheet, and icons.
+
+Run routing tests with Node.js 18 or later:
+
+```sh
+node --test tests/language.test.cjs
+```
 
 ## GitHub Pages
 
@@ -27,3 +33,5 @@ Publish this site before deploying the studio redirects. The studio links and le
 ## Website decisions
 
 See [ADR 0001](docs/adr/0001-website-marketing-and-macaron.md) for the marketing candidate list, accepted six-card scope, Macaron color tokens, and app image provenance. Deferred ideas require a separate decision.
+
+Language routing, fallback behavior, and SEO decisions are recorded in [ADR 0002](docs/adr/0002-separate-language-pages.md).
