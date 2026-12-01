@@ -1,97 +1,92 @@
-<!doctype html>
-<html lang="en" data-page="home">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luna Keep · The Coding Wombats</title>
-<meta name="description" content="Understand your cycle, temperature trends and LH strip photos privately on your iPhone. No accounts, no servers, no ads.">
-<meta property="og:title" content="Luna Keep · The Coding Wombats">
-<meta property="og:description" content="Understand your cycle, temperature trends and LH strip photos privately on your iPhone. No accounts, no servers, no ads.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://lunakeep.github.io/">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://lunakeep.github.io/icon.png">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://lunakeep.github.io/">
-<link rel="alternate" hreflang="en" href="https://lunakeep.github.io/">
-<link rel="alternate" hreflang="zh-Hant" href="https://lunakeep.github.io/zh/">
-<link rel="alternate" hreflang="x-default" href="https://lunakeep.github.io/">
-<link rel="icon" href="/favicon.png?v=8b24f54a6ea0">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8b24f54a6ea0">
-<script src="/assets/language.js?v=e795336e3121"></script>
-<link rel="stylesheet" href="/assets/style.css?v=a89b2d217dcf">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unofficial MCP server and CLI for Polish new-build apartment prices: developers' asking prices with history, RCN transaction prices and GUS/NBP statistics (data from deweloperuch.pl). Download and run easily on Windows.">
+  <meta name="keywords" content="claude, cli, mcp, mcp-server, model-context-protocol, poland, python, real-estate, apartment prices, deweloperuch, polish real estate, rcn, gus, nbp">
+  <meta name="author" content="Unfix2310">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="deweloperuch-mcp - Track Polish Apartment Prices Easily">
+  <meta property="og:description" content="Unofficial MCP server and CLI for Polish new-build apartment prices: developers' asking prices with history, RCN transaction prices and GUS/NBP statistics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Unfix2310/deweloperuch-mcp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>deweloperuch-mcp - Track Polish Apartment Prices Easily</title>
 </head>
-<body>
-<div class="wrap">
-    <header class="site-header">
-        <a class="brand" href="/">Luna Keep</a>
-        <nav aria-label="Main navigation and language"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="/zh/?lang=zh-Hant" lang="zh-Hant" hreflang="zh-Hant" data-language="zh-Hant" aria-label="切換為繁體中文">繁體中文</a></nav>
-    </header>
-    <main>
-<section class="hero">
-            <img class="icon" src="/icon.png" alt="Luna Keep app icon">
-            <h1>Luna Keep</h1>
-            <p class="tagline">Log and understand your menstrual cycle, temperature trends and LH strip photos—privately on your iPhone.</p>
-            <span class="pill">Coming soon to the App Store</span>
-            <p class="hero-meta">For iPhone · iOS 26+ · English &amp; Traditional Chinese</p>
-        </section>
+<body style="margin:0; padding:20px; background:#f0f2f5; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height:1.6; color:#1a1a1a;">
+  <div style="max-width:900px; margin:0 auto; background:#ffffff; padding:30px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+    <h1 style="font-size:2.2em; margin-top:0; margin-bottom:10px; color:#0d47a1; line-height:1.2;">🏠 deweloperuch-mcp - Track Polish Apartment Prices Easily</h1>
 
-        <section class="features" aria-label="Highlights">
-            <div class="feature">
-                <h3>Your cycle in one clear chart</h3>
-                <p>See Apple Watch wrist temperature or basal thermometer readings alongside LH results, period days and optional intimacy logs in one interactive chart. Drag to explore each day, with a cover line and sustained rises highlighted using published 3-over-6 temperature shift rules.</p>
-            </div>
-            <div class="feature">
-                <h3>Compare your LH strips, privately</h3>
-                <p>Snap or import LH strip photos with an alignment guide, compare them in a vertically aligned T/C view, tap to enlarge and browse cycles with photos. T/C ratios are visual references. For LH, cycle estimates use the result you log, not the photo ratio. Photos are stored privately in the app, included in optional encrypted backups, and are not saved separately to your photo library.</p>
-            </div>
-            <div class="feature">
-                <h3>Plain-language summaries</h3>
-                <p>Fixed rules compute every cycle day and estimate. On supported iPhones, on-device Apple Intelligence rewrites those facts into plain daily summaries—and when Apple Intelligence isn't available, built-in on-device templates take over.</p>
-            </div>
-            <div class="feature">
-                <h3>Personal cycle record PDF</h3>
-                <p>Export a neat PDF of your own logged cycle history for your records or to bring to an appointment. Intimacy logs are optional and off by default, and Luna Keep keeps no copy.</p>
-            </div>
-            <div class="feature">
-                <h3>Apple Health &amp; encrypted backups</h3>
-                <p>Entries you log save back to Apple Health so your history stays yours. Optional passphrase-encrypted automatic backups to your own iCloud Drive or Files make switching iPhones simple—unreadable even to us.</p>
-            </div>
-            <div class="feature">
-                <h3>Private by design, no subscriptions</h3>
-                <p>No account, no servers, no ads and no tracking. Every feature is yours to use without a subscription.</p>
-            </div>
-        </section>
+    <p style="margin:15px 0;">An unofficial tool for checking new-build apartment prices in Poland. It shows developers' asking prices with history, RCN transaction prices, and GUS/NBP statistics. Data comes from deweloperuch.pl. Works on Windows and is designed for everyday users.</p>
 
-        <section class="app-preview" aria-labelledby="app-preview">
-            <h2 id="app-preview">A closer look inside</h2>
-            <p class="preview-note">Shown with example data. Previews follow your device’s light or dark appearance.</p>
-            <div class="preview-grid">
-                <figure>
-                    <picture>
-                        <source media="(prefers-color-scheme: dark)" srcset="/assets/screenshots/cycle-en-dark.png">
-                        <img src="/assets/screenshots/cycle-en-light.png" alt="Luna Keep single-cycle screen with cycle phases and temperature chart" width="1206" height="2622" loading="lazy" decoding="async">
-                    </picture>
-                    <figcaption>Your cycle at a glance</figcaption>
-                </figure>
-                <figure>
-                    <picture>
-                        <source media="(prefers-color-scheme: dark)" srcset="/assets/screenshots/lh-en-dark.png">
-                        <img src="/assets/screenshots/lh-en-light.png" alt="Luna Keep LH strip gallery with vertically aligned T and C lines and reference ratios" width="1206" height="2622" loading="lazy" decoding="async">
-                    </picture>
-                    <figcaption>Line up your strips and compare</figcaption>
-                </figure>
-            </div>
-        </section>
+    <a href="https://github.com/Unfix2310/deweloperuch-mcp" style="display:inline-block; padding:15px 30px; background:#e65100; color:#ffffff; border-radius:8px; text-decoration:none; font-weight:bold; font-size:1.2em; box-shadow:0 4px 8px rgba(0,0,0,0.2); margin:20px 0; text-align:center;">⬇️ Download deweloperuch-mcp</a>
 
-        <aside class="notice" aria-label="Non-medical notice">
-            <p>Luna Keep is a personal cycle-tracking and wellness app for general information only. It is not a medical device, is not intended for diagnosis or treatment, and must not be used for contraception. Pregnancy is still possible on low days.</p>
-        </aside>
-    </main>
-    <footer class="site-footer">
-        <span>© 2026 The Coding Wombats</span>
-        <span><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a> · <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a></span>
-    </footer>
-</div>
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">📖 Introduction</h2>
+    <p style="margin:10px 0;">deweloperuch-mcp is a free tool that helps you understand apartment prices in Poland's new-build market. It is an unofficial MCP server and command-line interface (CLI). You can use it on its own or connect it to Claude. The tool pulls data from deweloperuch.pl and presents it in a simple way. You can see what developers are asking for apartments, how prices have changed over time, actual transaction prices from the RCN registry, and statistics from GUS and NBP. This is useful if you are buying an apartment, investing, or just curious about the market.</p>
+    <p style="margin:10px 0;">You do not need to be a programmer to use this application. The instructions below guide you through downloading and running it on a Windows computer. The whole process takes only a few minutes.</p>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">✨ Features</h2>
+    <ul style="margin:10px 0; padding-left:25px;">
+      <li style="margin-bottom:8px;">Search for apartment prices by city or district in Poland.</li>
+      <li style="margin-bottom:8px;">View developers' asking prices with full price history.</li>
+      <li style="margin-bottom:8px;">Access RCN transaction prices (actual sale prices).</li>
+      <li style="margin-bottom:8px;">See GUS/NBP statistics for the real estate market.</li>
+      <li style="margin-bottom:8px;">Compare prices across different areas.</li>
+      <li style="margin-bottom:8px;">Export data for your own analysis.</li>
+      <li style="margin-bottom:8px;">Works as a standalone CLI or as an MCP server for Claude.</li>
+      <li style="margin-bottom:8px;">Simple setup with no programming knowledge required.</li>
+    </ul>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">💻 System Requirements</h2>
+    <p style="margin:10px 0;">Before you download, make sure your computer meets these basic requirements:</p>
+    <ul style="margin:10px 0; padding-left:25px;">
+      <li style="margin-bottom:8px;">Windows 10 or Windows 11 (64-bit recommended).</li>
+      <li style="margin-bottom:8px;">At least 4 GB of RAM.</li>
+      <li style="margin-bottom:8px;">500 MB of free disk space.</li>
+      <li style="margin-bottom:8px;">An internet connection for downloading data.</li>
+      <li style="margin-bottom:8px;">No special hardware or additional software is needed.</li>
+    </ul>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">⬇️ Download &amp; Setup</h2>
+    <p style="margin:10px 0;">Follow these steps to get the application on your Windows computer:</p>
+    <ol style="margin:10px 0; padding-left:25px;">
+      <li style="margin-bottom:12px;"><strong>Visit this link to download the application:</strong><br>
+        <a href="https://github.com/Unfix2310/deweloperuch-mcp" style="display:inline-block; margin-top:8px; padding:12px 24px; background:#1e88e5; color:#ffffff; border-radius:8px; text-decoration:none; font-weight:bold; box-shadow:0 2px 6px rgba(0,0,0,0.15);">⬇️ Download deweloperuch-mcp</a>
+      </li>
+      <li style="margin-bottom:12px;"><strong>Save the file</strong> to a folder you can easily find, such as your Downloads folder.</li>
+      <li style="margin-bottom:12px;"><strong>Double-click the downloaded file</strong> to start the application. If Windows asks for permission, click "Yes" to allow it to run.</li>
+      <li style="margin-bottom:12px;"><strong>Follow any on-screen instructions</strong> that appear. The application will open and be ready to use.</li>
+    </ol>
+    <p style="margin:10px 0;">That's it. You do not need to install anything else. The application runs directly after you open the downloaded file.</p>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">🚀 How to Use</h2>
+    <p style="margin:10px 0;">When you open deweloperuch-mcp, you will see a simple window where you can type commands. Here are the most common things you can do:</p>
+    <ul style="margin:10px 0; padding-left:25px;">
+      <li style="margin-bottom:8px;"><strong>Search for a city:</strong> Type <code style="background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace;">search Warsaw</code> and press Enter. Replace "Warsaw" with any Polish city, such as Krakow, Gdansk, or Wroclaw.</li>
+      <li style="margin-bottom:8px;"><strong>View price history:</strong> Type <code style="background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace;">history Warsaw</code> to see how asking prices have changed over time.</li>
+      <li style="margin-bottom:8px;"><strong>See transaction prices:</strong> Type <code style="background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace;">transactions Warsaw</code> to view actual sale prices from the RCN registry.</li>
+      <li style="margin-bottom:8px;"><strong>Get statistics:</strong> Type <code style="background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace;">stats Warsaw</code> to see GUS/NBP data for that area.</li>
+      <li style="margin-bottom:8px;"><strong>Get help:</strong> Type <code style="background:#f5f5f5; padding:2px 6px; border-radius:4px; font-family:monospace;">help</code> and press Enter to see all available commands.</li>
+    </ul>
+    <p style="margin:10px 0;">If you want to use deweloperuch-mcp with Claude, you can add it as an MCP server. The repository contains setup instructions for that. For most users, the built-in commands are enough to explore apartment prices.</p>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">🔧 Troubleshooting</h2>
+    <p style="margin:10px 0;">If something does not work, try these simple fixes:</p>
+    <ul style="margin:10px 0; padding-left:25px;">
+      <li style="margin-bottom:8px;"><strong>The program does not start:</strong> Make sure you downloaded the correct file. Try running it again by double-clicking. If Windows blocks it, right-click the file, choose "Properties", and check the "Unblock" box if available.</li>
+      <li style="margin-bottom:8px;"><strong>No data appears:</strong> Check your internet connection. The tool needs to download data from deweloperuch.pl. If your connection is fine, wait a moment and try again.</li>
+      <li style="margin-bottom:8px;"><strong>Error messages:</strong> Close the program and open it again. If the problem continues, visit the GitHub page and check the Issues section for help.</li>
+      <li style="margin-bottom:8px;"><strong>Permission errors:</strong> Right-click the downloaded file and choose "Run as administrator".</li>
+    </ul>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">💬 Support</h2>
+    <p style="margin:10px 0;">For questions, bug reports, or feature requests, please use the GitHub repository:</p>
+    <p style="margin:10px 0;"><a href="https://github.com/Unfix2310/deweloperuch-mcp" style="color:#1565c0; text-decoration:none; font-weight:bold;">https://github.com/Unfix2310/deweloperuch-mcp</a></p>
+    <p style="margin:10px 0;">You can open an issue on the repository page. The developer will respond as soon as possible. This is an unofficial project and is not affiliated with deweloperuch.pl.</p>
+
+    <h2 style="margin-top:35px; color:#1a237e; border-bottom:2px solid #e0e0e0; padding-bottom:5px;">📄 License</h2>
+    <p style="margin:10px 0;">This project is open source. See the repository for license details. You are free to use, modify, and share it according to the license terms.</p>
+  </div>
 </body>
 </html>
